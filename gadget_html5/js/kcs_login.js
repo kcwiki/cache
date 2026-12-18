@@ -21,6 +21,8 @@
             var worldParams = {};
             worldParams[gadgets.io.RequestParameters.METHOD] = gadgets.io.MethodType.GET;
             worldParams[gadgets.io.RequestParameters.CONTENT_TYPE] = gadgets.io.ContentType.JSON;
+            worldParams[gadgets.io.RequestParameters.AUTHORIZATION] = gadgets.io.AuthorizationType.SIGNED;
+
             var date = new Date();
             gadgets.io.makeRequest(ConstServerInfo.Gadget + "kcsapi/api_world/get_id/" + viewer.getId() + "/1/" + date.getTime(), function(worldResponse) {
                 var json = eval(worldResponse.text);

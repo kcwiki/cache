@@ -30,11 +30,10 @@ ConstServerInfo.World =
     KCS_PROTOCOL + "w19s" + KCS_DOMAIN + "/",
     KCS_PROTOCOL + "w20h" + KCS_DOMAIN + "/"
 ];
-ConstServerInfo.OSAPI = "osapi.dmm.com";
-ConstServerInfo.NETGAME = KCS_PROTOCOL + "www.dmm.com";
+ConstServerInfo.OSAPI = "osapi.games.dmm.com";
+ConstServerInfo.NETGAME = KCS_PROTOCOL + "play.games.dmm.com";
 
 var ConstURLInfo = {};
-ConstURLInfo.ConnectionCheckURL = ConstServerInfo.Gadget + "index.html";
 ConstURLInfo.LoginURL = "kcsapi/api_auth_member/dmmlogin/";
 
 var MaintenanceInfo = {};
