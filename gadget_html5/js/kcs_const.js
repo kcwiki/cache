@@ -40,4 +40,4 @@ var MaintenanceInfo = {};
 MaintenanceInfo.IsDoing = 0;
 
 var VersionInfo = {};
-VersionInfo.scriptVesion = "6.3.9.2";
+VersionInfo.scriptVesion = "6.4.0.0";
